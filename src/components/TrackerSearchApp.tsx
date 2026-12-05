@@ -144,7 +144,7 @@ export default function TrackerSearchApp() {
 
   const deferredSource = useDeferredValue(committedSource);
   const deferredTarget = useDeferredValue(committedTarget);
-  const isStale = sourceSearch !== committedSource || targetSearch !== committedTarget;
+  const isStale = committedSource !== deferredSource || committedTarget !== deferredTarget;
 
   const [mounted, setMounted] = useState(false);
 
