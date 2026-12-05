@@ -218,22 +218,22 @@ export default function TrackerSearchApp() {
   }, [deferredSource, deferredTarget, maxJumps, maxDays, sortBy, sortDirection, mounted, pathname, router, searchParams, routesPerPageFromQuery, sourcePagesFromQuery]);
 
   useEffect(() => {
-      if (!deferredSource && !deferredTarget) {
-        setTimeout(() => {
-          setFoundPaths([]);
-          setSearchError(null);
-        }, 0);
-        return;
-      }
-
     const requestId = latestRequestIdRef.current + 1;
     latestRequestIdRef.current = requestId;
+
+    if (!deferredSource && !deferredTarget) {
+      setFoundPaths([]);
+      setSearchError(null);
+      setIsLoading(false);
+      return;
+    }
+
     const controller = new AbortController();
 
-    const timeoutId = setTimeout(async () => {
-      setIsLoading(true);
-      setSearchError(null);
+    setIsLoading(true);
+    setSearchError(null);
 
+    const fetchRoutes = async () => {
       try {
         const params = new URLSearchParams();
         if (deferredSource) params.append("source", deferredSource);
@@ -259,7 +259,7 @@ export default function TrackerSearchApp() {
           setFoundPaths(payload as PathResult[]);
         }
       } catch (error) {
-        if (controller.signal.aborted) {
+        if (controller.signal.aborted || requestId !== latestRequestIdRef.current) {
           return;
         }
 
@@ -271,10 +271,10 @@ export default function TrackerSearchApp() {
           setIsLoading(false);
         }
       }
-    }, 300);
+    };
 
+    void fetchRoutes();
     return () => {
-      clearTimeout(timeoutId);
       controller.abort();
     };
   }, [deferredSource, deferredTarget, maxJumps, maxDays]);
@@ -861,7 +861,11 @@ export default function TrackerSearchApp() {
                     }}
                     onChange={(e) => {
                       if (isUsingCollection) return;
-                      setSourceSearch(e.target.value);
+                      const nextSource = e.target.value;
+                      setSourceSearch(nextSource);
+                      if (!nextSource.trim()) {
+                        setCommittedSource("");
+                      }
                       setVisiblePathsBySource({});
                       setShowSourceSug(true);
                       setSourceActiveIndex(-1);
@@ -902,7 +906,11 @@ export default function TrackerSearchApp() {
                   value={targetSearch}
                   onFocus={() => setShowTargetSug(true)}
                   onChange={(e) => {
-                    setTargetSearch(e.target.value);
+                    const nextTarget = e.target.value;
+                    setTargetSearch(nextTarget);
+                    if (!nextTarget.trim()) {
+                      setCommittedTarget("");
+                    }
                     setVisiblePathsBySource({});
                     setShowTargetSug(true);
                     setTargetActiveIndex(-1);
