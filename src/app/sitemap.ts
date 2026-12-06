@@ -9,15 +9,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
-    {
-      url: `${siteUrl}/directory`,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${siteUrl}/map`,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
   ];
 }

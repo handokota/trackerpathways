@@ -13,6 +13,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/map",
   },
+  robots: {
+    index: false,
+    follow: true,
+  },
 };
 
 const data = rawData as unknown as DataStructure;
