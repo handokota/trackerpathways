@@ -233,6 +233,7 @@
     "RocketHD": [60, "Lunar Explorer: 2 months, 2TiB Upload, ratio>=1.0, avg seedtime>=1 month"],
     "Secret Cinema": [60, "Cinematographer: 2 months, in the 50th overall percentile/95th seeding percentile"],
     "seedpool": [180, "SuperPool: 6 months, 1TiB seedsize, ratio>=1"],
+    "SkipTheCommercials": [180, "Finale: 6 months, 10TiB seedsize, ratio>=1.0, avg seedtime>=2 months; or, Prestige: 6 months, 25 TiB Upload, ratio>=1.0, avg seedtime>=1 month, 50 torrents uploaded"],
     "TeamHD": [0, "Invite forum access"],
     "TheGeeks": [0, "Invite forum access"],
     "TheLeachZone": [0, "Invite forum access"],
