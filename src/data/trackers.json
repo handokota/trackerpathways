@@ -377,7 +377,7 @@
       "YuScene": { "days": 0, "reqs": "Invite forum access", "active": "Yes", "updated": "Oct 2026" }
     },
     "BitPorn": {
-      "BrokenStones": { "days": 0, "reqs": "Insane User", "active": "Yes", "updated": "Feb 2026" },
+      "BrokenStones": { "days": 0, "reqs": "Invite forum access", "active": "Yes", "updated": "Dec 2026" },
       "DarkPeers": { "days": 0, "reqs": "Insane User", "active": "Yes", "updated": "Feb 2026" },
       "seedpool": { "days": 0, "reqs": "Insane User", "active": "Yes", "updated": "Feb 2026" }
     },
