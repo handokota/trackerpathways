@@ -206,6 +206,7 @@
     "Empornium": [56, "Great Perv: 8 weeks, 100 GB upload, 5 torrents, ratio>1.05 or Sextreme Perv: 13 weeks, 1 TB upload, 50 torrents, ratio>1.05"],
     "GazelleGames": [30, "Pro Gamer: 1200 points, 30 days; Legendary Gamer: 3000 points, 90 days"],
     "Great Poster Wall": [14, "PU: 2 weeks, 200GB download, 1 upload, ratio>=1.2"],
+    "Happy Fappy": [196, "Toy Expert: 28 weeks, 500 uploads, uploaded 25 TB, ratio 5.0, 100 Forum Posts"],
     "HD-Space": [0, "HD Spacer: 100GB upload, ratio>1.05"],
     "HD-Torrents": [0, "HD Monster: 250GB upload, ratio>2"],
     "HDBits": [365, "1080i: 1 year, 2FA enabled for at least 1 month, last email/password change must have been more than a month ago"],
@@ -243,7 +244,7 @@
     "U2.dmhy": [56, "PU: 8 weeks, 50GB download, ratio >= 1.05"],
     "Upload.cx": [84, "PU: 12 weeks, 3TiB upload, ratio >= 1"],
     "UpscaleVault": [0, "Invite forum access"],
-    "YuScene": [60, "Super User: 2 months, ratio >=0.70, uploaded >=5 TiB"]
+    "YuScene": [30, "Super User: 2 months, ratio >=0.70, uploaded >=5 TiB OR Seeder: 1 month, ratio >=0.70, seedsize 4 TiB"]
   },
   "routeInfo": {
     "Aither": {
@@ -378,8 +379,8 @@
     },
     "BitPorn": {
       "BrokenStones": { "days": 0, "reqs": "Invite forum access", "active": "Yes", "updated": "Dec 2026" },
-      "DarkPeers": { "days": 0, "reqs": "Insane User", "active": "Yes", "updated": "Feb 2026" },
-      "seedpool": { "days": 0, "reqs": "Insane User", "active": "Yes", "updated": "Feb 2026" }
+      "DarkPeers": { "days": 0, "reqs": "Insane User", "active": "No", "updated": "Dec 2026" },
+      "seedpool": { "days": 0, "reqs": "1 TB seedsize", "active": "Yes", "updated": "Dec 2026" }
     },
     "Blutopia": {
       "BrokenStones": { "days": 0, "reqs": "Invite forum access", "active": "Yes", "updated": "Oct 2026" },
@@ -848,11 +849,11 @@
       "Upload.cx": { "days": 0, "reqs": "Invite forum access", "active": "Yes", "updated": "Dec 2026" }
     },
     "ReelFliX": {
-      "BitPorn": { "days": 180, "reqs": "Elite+, 6 months, 8TB \"upload volume\", \"No warnings ever\", 2x additional tracker profile screenshots (Not FL, IPT, TD, TL or \"low quality\")", "active": "Yes", "updated": "Aug 2025" },
-      "Fappaizuri": { "days": 0, "reqs": "Elite+, 10TB \"upload size\"", "active": "Yes", "updated": "Aug 2025" },
+      "BitPorn": { "days": 180, "reqs": "Elite+, 6 months, 8TB \"upload volume\", \"No warnings ever\", 2x additional tracker profile screenshots (Not FL, IPT, TD, TL or \"low quality\")", "active": "Yes", "updated": "Dec 2026" },
+      "Fappaizuri": { "days": 0, "reqs": "Elite+, 10TB \"upload size\"", "active": "Yes", "updated": "Dec 2026" },
       "HDCity": { "days": 0, "reqs": "Elite+, 10TB \"upload size\", (optional) additional tracker profile screenshots", "active": "Yes", "updated": "Aug 2025" },
       "Last Digital Underground": { "days": 0, "reqs": "Elite+", "active": "Yes", "updated": "Aug 2025" },
-      "LST": { "days": 90, "reqs": "Elite+, 3 months", "active": "Yes", "updated": "Aug 2025" },
+      "LST": { "days": 270, "reqs": "Elite+, 9 months, 6 TB seedsize with an average seedtime of 3 months", "active": "Yes", "updated": "Dec 2026" },
       "Luminarr": { "days": 90, "reqs": "3 months", "active": "Yes", "updated": "Feb 2026" },
       "OldToonsWorld": { "days": 0, "reqs": "Invite forum access", "active": "Yes", "updated": "Aug 2025" },
       "seedpool": { "days": 0, "reqs": "Invite forum access", "active": "Yes", "updated": "Aug 2025" },
